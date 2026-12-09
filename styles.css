@@ -204,7 +204,7 @@ details p{margin:8px 0 0; font-size:14.5px; color:var(--sub)}
 /* PC */
 @media (min-width:760px){
   .wrap{max-width:680px; padding-top:30px}
-  .sides{grid-template-columns:1fr 1fr; align-items:stretch; gap:10px}
+  .sides{grid-template-columns:1fr 1fr; align-items:stretch; gap:46px}
   .vs{
     position:absolute; left:50%; top:50%; transform:translate(-50%,-50%);
     width:34px; height:34px; border-radius:50%; background:var(--paper); border:1.5px solid var(--line);
