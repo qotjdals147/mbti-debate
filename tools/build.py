@@ -63,7 +63,10 @@ def build():
         head, rest = html.split(start, 1)
         _, tail = rest.split(end, 1)
         html = head + start + "\n" + topic_html + "\n" + end + tail
+    had_token = "{{COUNT}}" in html
     html = html.replace("{{COUNT}}", str(total))
+    if not had_token and ("%d개" % total) not in html:
+        print("WARNING: index.html에 \"%d개\" 표기가 없습니다. {{COUNT}} 토큰이 이미 치환되어 있어 개수가 어긋날 수 있으니 index.html의 숫자를 직접 확인하세요." % total)
     html_path.write_text(html, encoding="utf-8")
 
     print("items: %d" % total)

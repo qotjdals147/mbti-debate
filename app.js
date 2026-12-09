@@ -148,6 +148,8 @@
     var c = current();
 
     paintFilters();
+    var tb = document.querySelector('.toolbar');
+    if (tb) tb.hidden = false;
     badge.textContent = f === 'all' ? (S.badgeAll || '전체') : LABEL[f];
     doneDesc.textContent = total + '개 질문을 모두 봤어요. 새로 섞으면 다시 처음부터 돌 수 있습니다.';
 
@@ -176,6 +178,8 @@
   }
 
   function showDone(total) {
+    var tb = document.querySelector('.toolbar');
+    if (tb) tb.hidden = true;
     card.classList.add('is-done');
     doneBox.hidden = false;
     counter.textContent = total + ' / ' + total;
