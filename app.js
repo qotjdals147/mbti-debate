@@ -151,6 +151,7 @@
     badge.textContent = f === 'all' ? (S.badgeAll || '전체') : LABEL[f];
     doneDesc.textContent = total + '개 질문을 모두 봤어요. 새로 섞으면 다시 처음부터 돌 수 있습니다.';
 
+    if (done) { showDone(total); return; }
     if (!c.item) { showDone(total); return; }
 
     card.classList.remove('is-done');
