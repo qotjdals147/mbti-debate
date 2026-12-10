@@ -1,7 +1,7 @@
-# 술자리 MBTI 논쟁 (mbti-debate)
+# MBTI 논쟁 (mbti-debate)
 
 앱팩(AppPack) 스낵 시리즈 — MBTI 성향 축(F vs T, J vs P, E vs I, N vs S)에 따라 입장이 갈리는
-술자리 토론 주제 60개를 카드로 넘겨 보는 모바일 퍼스트 웹앱입니다.
+토론 주제 60개를 카드로 넘겨 보는 모바일 퍼스트 웹앱입니다.
 
 - 배포: https://mbti-debate.pages.dev (Cloudflare Pages, 앱팩 공용 계정)
 - 포탈: https://apppack.pages.dev
